@@ -18,9 +18,9 @@ All Abusix API endpoints are supported that are applicable to Maltego Entities a
 
 1. From "_IPv4 Address_" `maltego.IPv4Address` To [`Abusix ContactDB`](https://abusix.com/contactdb.html)
 
-### Maltego Transform Set
+### Maltego Transform Sets
 The Maltego Transforms for [`Abusix LeakDB`](https://leakdb.abusix.com/) belong to the `Breached` Transform Set, which is shared with the [Maltego Transforms for haveibeenpwned](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/).  This Transform Set allows concurrent execution of the `Email Address` and `Password` (represented as a phrase) Maltego Transforms.
 
-The Maltego Transforms for [`Abusix ContactDB`](https://abusix.com/contactdb.html) belong to the `WHOIS Abuse Contact` Transform Set.
+The Maltego Transforms for [`Abusix ContactDB`](https://abusix.com/contactdb.html) belong to the `Abuse Contact` Transform Set.
 
  
