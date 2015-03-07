@@ -21,6 +21,6 @@ All Abusix API endpoints are supported that are applicable to Maltego Entities a
 ### Maltego Transform Sets
 The Maltego Transforms for [`Abusix LeakDB`](https://leakdb.abusix.com/) belong to the `Breached` Transform Set, which is shared with the [Maltego Transforms for haveibeenpwned](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/).  This Transform Set allows concurrent execution of the `Email Address` and `Password` (represented as a phrase) Maltego Transforms.
 
-The Maltego Transforms for [`Abusix ContactDB`](https://abusix.com/contactdb.html) belong to the `Abuse Contact` Transform Set.
+The Maltego Transform for [`Abusix ContactDB`](https://abusix.com/contactdb.html) belong to the `Abuse Contact` Transform Set.
 
  
