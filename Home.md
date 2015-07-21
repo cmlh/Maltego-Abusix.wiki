@@ -9,6 +9,9 @@
 ## Maltego Configuration
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-Abusix.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-Abusix.mtz)
 
+## Maltego Transform Hub
+![Transform Hub Configuration](https://raw.githubusercontent.com/cmlh/Maltego-Abusix/gh-pages/Images/Abusix-Transform_Hub-Local_Configuration.png)
+
 ### Maltego Transforms
 All Abusix API endpoints are supported that are applicable to Maltego Entities and include the following:
 
