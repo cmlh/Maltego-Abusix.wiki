@@ -2,6 +2,8 @@
 
 ## Supported Abusix API Endpoints
 
+All @Abusix API endpoints are supported that are applicable to Maltego Entities and includes the following:
+
 1. [ContactDB](https://abusix.com/contactdb.html)
 
 1. [LeakDB](https://leakdb.abusix.com/)
@@ -9,7 +11,13 @@
 ## Maltego Configuration
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-Abusix.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-Abusix.mtz)
 
-## Maltego Transform Hub
+### Maltego Transform Seed
+
+The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/abusix`](https://cetas.paterva.com/TDS/runner/showseed/abusix).
+
+This Seed is shared with other Maltego CE end users.
+
+### Maltego Transform Hub
 ![Transform Hub Configuration](https://raw.githubusercontent.com/cmlh/Maltego-Abusix/gh-pages/Images/Abusix-Transform_Hub-Local_Configuration.png)
 
 ### Maltego Transforms
